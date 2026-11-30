@@ -38,8 +38,15 @@ To run this application locally on your machine:
 
 Bash
 ```# 1. Clone the repository
-git clone [https://github.com/SreedanSKumar/ksrtc-dockerised.git](https://github.com/SreedanSKumar/ksrtc-dockerised.git)
-cd ksrtc-dockerised
+# 1. Clone the repository
+git clone https://github.com/anjaliiiiiiii333/ksrtc-cloud.git
+cd ksrtc-cloud
+
+# 2. Install dependencies
+npm install
+
+# 3. Start the development server
+npm run dev
 
 # 2. Install dependencies
 npm install
