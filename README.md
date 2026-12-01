@@ -34,10 +34,10 @@ This project eliminates manual cloud provisioning and deployments.
 └── package.json             # Node dependencies
 ```
 ## 💻 Local Development
+
 To run this application locally on your machine:
 
-Bash
-```# 1. Clone the repository
+```bash
 # 1. Clone the repository
 git clone https://github.com/anjaliiiiiiii333/ksrtc-cloud.git
 cd ksrtc-cloud
@@ -47,15 +47,9 @@ npm install
 
 # 3. Start the development server
 npm run dev
-
-# 2. Install dependencies
-npm install
-
-# 3. Start the development server
-npm run dev
 ```
-Open http://localhost:3000 with your browser.
 
+Open http://localhost:3000 with your browser.
 ## ☁️ Cloud Deployment Setup
 To deploy this infrastructure yourself, you must configure the following GitHub Repository Secrets:
 ```
